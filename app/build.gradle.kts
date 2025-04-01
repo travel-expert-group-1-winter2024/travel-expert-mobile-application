@@ -52,3 +52,7 @@ dependencies {
     // For permission handling
     implementation ("pub.devrel:easypermissions:3.0.0")
 }
+
+tasks.named("preBuild") {
+    dependsOn(rootProject.tasks.named("startApi"))
+}
